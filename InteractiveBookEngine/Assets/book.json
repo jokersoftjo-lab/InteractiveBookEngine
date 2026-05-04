@@ -1,0 +1,16 @@
+﻿{
+  "pages": [
+    {
+      "type": "text",
+      "content": "بدأت القصة في مدينة قديمة..."
+    },
+    {
+      "type": "video",
+      "content": "intro.mp4"
+    },
+    {
+      "type": "text",
+      "content": "ثم واصل البطل رحلته..."
+    }
+  ]
+}
